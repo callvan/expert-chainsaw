@@ -142,6 +142,8 @@
     font-size:16px;
     line-height:1.65;
     overflow-x:hidden;
+    word-break:keep-all;
+    overflow-wrap:break-word;
     -webkit-font-smoothing:antialiased;
   }
   img{max-width:100%;display:block;height:auto}
@@ -154,6 +156,8 @@
   .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:34px;padding-top:6px;padding-bottom:6px}
   .topbar .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#5fd39a;margin-right:6px;vertical-align:1px}
   .topbar strong{color:#fff;font-weight:700}
+  .topbar .tb-extra{display:none}
+  @media(min-width:560px){.topbar .tb-extra{display:inline}}
   .topbar a{color:#ffd9be;text-decoration:none;font-weight:700;white-space:nowrap}
 
   /* ---------- 헤더 ---------- */
@@ -210,6 +214,7 @@
   .hero-facts li{font-size:12.5px;font-weight:700;color:#eaf2ef;padding:0 13px;border-left:1px solid rgba(255,255,255,.18);white-space:nowrap}
   .hero-facts li:first-child{padding-left:0;border-left:0}
   .hero-facts li span{color:var(--accent-soft)}
+  @media(max-width:767px){.hero{padding-bottom:calc(clamp(26px,6vw,54px) + 74px)}}
 
   /* ---------- 지역 띠 ---------- */
   .region{background:var(--ink);color:#f4e6cf;padding:13px 0;overflow:hidden;border-top:1px solid rgba(255,255,255,.06)}
@@ -285,6 +290,7 @@
   .car-plain p{margin:6px 0 0;font-size:13.5px;color:#4a6165;line-height:1.65}
   .buy-note{margin-top:16px;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:13.8px;line-height:1.7;color:#3d565a}
   .buy-note b{color:var(--accent);white-space:nowrap}
+  @media(max-width:560px){.buy-note{flex-direction:column;gap:4px}}
 
   /* ---------- 절차 ---------- */
   .steps{display:grid;gap:12px;margin-top:28px;counter-reset:step}
@@ -366,7 +372,7 @@
 
 <div class="topbar">
   <div class="wrap">
-    <div><span class="dot"></span>경남 김해·장유·창원 <strong>현지 업체</strong> · 연중무휴 24시간 접수</div>
+    <div><span class="dot"></span>경남 김해·장유·창원 <strong>현지 업체</strong><span class="tb-extra"> · 연중무휴 24시간 접수</span></div>
     <a href="tel:010-4313-4005">010-4313-4005</a>
   </div>
 </div>
