@@ -214,7 +214,14 @@
   .hero-facts li{font-size:12.5px;font-weight:700;color:#eaf2ef;padding:0 13px;border-left:1px solid rgba(255,255,255,.18);white-space:nowrap}
   .hero-facts li:first-child{padding-left:0;border-left:0}
   .hero-facts li span{color:var(--accent-soft)}
-  @media(max-width:767px){.hero{padding-bottom:calc(clamp(26px,6vw,54px) + 74px)}}
+  @media(max-width:767px){
+    .hero{min-height:calc(100svh - 170px);padding:34px 0 92px}
+    .btn-lg{padding:13px 12px;font-size:14.5px}
+    .cta-row .btn{flex:1 1 0;min-width:0}
+    .hero .lead{margin-top:14px}
+    .hero .cta-row{margin-top:20px}
+    .hero-facts{margin-top:20px;padding-top:13px}
+  }
 
   /* ---------- 지역 띠 ---------- */
   .region{background:var(--ink);color:#f4e6cf;padding:13px 0;overflow:hidden;border-top:1px solid rgba(255,255,255,.06)}
