@@ -40,23 +40,52 @@
 
 <!-- ==================== 구조화 데이터 ==================== -->
 <script type="application/ld+json">
-{
+  {
   "@context": "https://schema.org",
   "@type": "AutoDealer",
   "name": "경남리버무역",
   "description": "김해·장유·창원에서 영업하는 중고차 해외직수출 업체. 차주가 있는 곳으로 직접 출장해 현장 검차·계약하고 당일 수출말소까지 처리합니다.",
   "url": "https://callvan.github.io/expert-chainsaw/",
+  "image": [
+    "https://callvan.github.io/expert-chainsaw/images/og-image.jpg",
+    "https://callvan.github.io/expert-chainsaw/images/hero-harbor.jpg",
+    "https://callvan.github.io/expert-chainsaw/images/site-visit.jpg"
+  ],
   "telephone": "010-4313-4005",
-  "image": "https://callvan.github.io/expert-chainsaw/images/og-image.jpg",
-  "areaServed": ["김해시", "창원시", "부산광역시", "양산시", "거제시", "진주시", "밀양시", "사천시", "경상남도"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "경상남도",
+    "addressLocality": "김해시",
+    "addressCountry": "KR"
+  },
+  "areaServed": [
+    "김해시",
+    "창원시",
+    "부산광역시",
+    "양산시",
+    "거제시",
+    "진주시",
+    "밀양시",
+    "사천시",
+    "경상남도"
+  ],
   "priceRange": "$$",
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
     "opens": "00:00",
     "closes": "23:59"
   }
 }
+  
 </script>
 <script type="application/ld+json">
 {
